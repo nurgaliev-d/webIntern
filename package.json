@@ -1,0 +1,20 @@
+{
+  "name": "interntasks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "rhytmeBot.js",
+  "scripts": {
+    "start": "node rhytmeBot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.0.1",
+    "openai": "^6.10.0",
+    "telegraf": "^4.16.3"
+  }
+}
